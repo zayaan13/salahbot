@@ -1,0 +1,19 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions
+
+requests
+
+pandas
+
+datetime
+
+tabulate
+
+pretty_html_table
+
+logging
+
+python-dotenv
