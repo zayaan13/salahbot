@@ -37,7 +37,7 @@ def retrieveData():
     }
 
     params = {
-        'GuidId': 'cd832084-3f7c-4396-ad17-4c449b41eda3',
+        'GuidId': os.getenv("GUIDE_ID"),
     }
 
     response = requests.get(
