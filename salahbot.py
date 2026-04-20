@@ -104,6 +104,10 @@ def iqamahChecker(prayers, lookForwardDays, lookForwardPeriod, lookForwardTimes,
 def salahBot(lookForwardDays, env, recipients):
     
     try:
+
+        if not os.path.exists("logs"):
+            os.makedirs("logs")
+
         logging.basicConfig(handlers=[logging.FileHandler(f'logs/logs-{env}.txt', 'a', 'utf-8')],
                             format="%(asctime)s %(levelname)s | %(message)s",
                             level=logging.INFO,
@@ -178,4 +182,6 @@ def salahBot(lookForwardDays, env, recipients):
         logging.info(f"FAILURE: Code failed, please investigate further")
 
 if __name__ == "__main__":
+    print("Running SalahBot in standalone mode...")
     salahBot(param_days, param_env, param_recip)
+    print("SalahBot execution completed.")
