@@ -13,9 +13,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-param_env = os.getenv("PARAM_ENV", "prod")
-param_days = int(os.getenv("PARAM_DAYS", "5"))
-param_recip = os.getenv("PARAM_RECIP", "hamid.qureshi@hbic.org.uk,digital@hbic.org.uk").split(",")
+param_env = os.getenv("PARAM_ENV")
+param_days = int(os.getenv("PARAM_DAYS"))
+param_recip = os.getenv("PARAM_RECIP").split(",")
 
 def retrieveData():
     headers = {
